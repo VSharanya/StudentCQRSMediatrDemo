@@ -1,0 +1,1 @@
+"bin/\nobj/\n.vs/\n*.user\n*.suo\n*.db\n*.log\n*.dll\n*.pdb\n*.vs/*\n*.idea/\n*.vscode/\n*.env\nsecrets.json\n*.db-journal" 

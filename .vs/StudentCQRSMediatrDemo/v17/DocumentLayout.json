@@ -1,0 +1,275 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\adm\\OneDrive\\Desktop\\CHUBB Training\\dotnet\\StudentCQRSMediatrDemo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6158FCFD-7205-4A78-D510-115868BEBE86}|StudentCQRSMediatrDemo.csproj|c:\\users\\adm\\onedrive\\desktop\\chubb training\\dotnet\\studentcqrsmediatrdemo\\behaviors\\validationbehavior.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6158FCFD-7205-4A78-D510-115868BEBE86}|StudentCQRSMediatrDemo.csproj|solutionrelative:behaviors\\validationbehavior.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6158FCFD-7205-4A78-D510-115868BEBE86}|StudentCQRSMediatrDemo.csproj|c:\\users\\adm\\onedrive\\desktop\\chubb training\\dotnet\\studentcqrsmediatrdemo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6158FCFD-7205-4A78-D510-115868BEBE86}|StudentCQRSMediatrDemo.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6158FCFD-7205-4A78-D510-115868BEBE86}|StudentCQRSMediatrDemo.csproj|c:\\users\\adm\\onedrive\\desktop\\chubb training\\dotnet\\studentcqrsmediatrdemo\\controllers\\studentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6158FCFD-7205-4A78-D510-115868BEBE86}|StudentCQRSMediatrDemo.csproj|solutionrelative:controllers\\studentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6158FCFD-7205-4A78-D510-115868BEBE86}|StudentCQRSMediatrDemo.csproj|c:\\users\\adm\\onedrive\\desktop\\chubb training\\dotnet\\studentcqrsmediatrdemo\\middlewares\\exceptionhandlingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6158FCFD-7205-4A78-D510-115868BEBE86}|StudentCQRSMediatrDemo.csproj|solutionrelative:middlewares\\exceptionhandlingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6158FCFD-7205-4A78-D510-115868BEBE86}|StudentCQRSMediatrDemo.csproj|c:\\users\\adm\\onedrive\\desktop\\chubb training\\dotnet\\studentcqrsmediatrdemo\\application\\commands\\createstudent\\createstudentvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6158FCFD-7205-4A78-D510-115868BEBE86}|StudentCQRSMediatrDemo.csproj|solutionrelative:application\\commands\\createstudent\\createstudentvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6158FCFD-7205-4A78-D510-115868BEBE86}|StudentCQRSMediatrDemo.csproj|c:\\users\\adm\\onedrive\\desktop\\chubb training\\dotnet\\studentcqrsmediatrdemo\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6158FCFD-7205-4A78-D510-115868BEBE86}|StudentCQRSMediatrDemo.csproj|solutionrelative:models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6158FCFD-7205-4A78-D510-115868BEBE86}|StudentCQRSMediatrDemo.csproj|c:\\users\\adm\\onedrive\\desktop\\chubb training\\dotnet\\studentcqrsmediatrdemo\\application\\queries\\getallstudents\\getallstudentshandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6158FCFD-7205-4A78-D510-115868BEBE86}|StudentCQRSMediatrDemo.csproj|solutionrelative:application\\queries\\getallstudents\\getallstudentshandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6158FCFD-7205-4A78-D510-115868BEBE86}|StudentCQRSMediatrDemo.csproj|c:\\users\\adm\\onedrive\\desktop\\chubb training\\dotnet\\studentcqrsmediatrdemo\\application\\queries\\getallstudents\\getallstudentsquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6158FCFD-7205-4A78-D510-115868BEBE86}|StudentCQRSMediatrDemo.csproj|solutionrelative:application\\queries\\getallstudents\\getallstudentsquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6158FCFD-7205-4A78-D510-115868BEBE86}|StudentCQRSMediatrDemo.csproj|c:\\users\\adm\\onedrive\\desktop\\chubb training\\dotnet\\studentcqrsmediatrdemo\\application\\commands\\deletestudent\\deletestudenthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6158FCFD-7205-4A78-D510-115868BEBE86}|StudentCQRSMediatrDemo.csproj|solutionrelative:application\\commands\\deletestudent\\deletestudenthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6158FCFD-7205-4A78-D510-115868BEBE86}|StudentCQRSMediatrDemo.csproj|c:\\users\\adm\\onedrive\\desktop\\chubb training\\dotnet\\studentcqrsmediatrdemo\\application\\commands\\deletestudent\\deletestudentcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6158FCFD-7205-4A78-D510-115868BEBE86}|StudentCQRSMediatrDemo.csproj|solutionrelative:application\\commands\\deletestudent\\deletestudentcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6158FCFD-7205-4A78-D510-115868BEBE86}|StudentCQRSMediatrDemo.csproj|c:\\users\\adm\\onedrive\\desktop\\chubb training\\dotnet\\studentcqrsmediatrdemo\\application\\commands\\updatestudent\\updatestudentcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6158FCFD-7205-4A78-D510-115868BEBE86}|StudentCQRSMediatrDemo.csproj|solutionrelative:application\\commands\\updatestudent\\updatestudentcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6158FCFD-7205-4A78-D510-115868BEBE86}|StudentCQRSMediatrDemo.csproj|c:\\users\\adm\\onedrive\\desktop\\chubb training\\dotnet\\studentcqrsmediatrdemo\\application\\commands\\updatestudent\\updatestudenthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6158FCFD-7205-4A78-D510-115868BEBE86}|StudentCQRSMediatrDemo.csproj|solutionrelative:application\\commands\\updatestudent\\updatestudenthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6158FCFD-7205-4A78-D510-115868BEBE86}|StudentCQRSMediatrDemo.csproj|c:\\users\\adm\\onedrive\\desktop\\chubb training\\dotnet\\studentcqrsmediatrdemo\\application\\commands\\createstudent\\createstudenthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6158FCFD-7205-4A78-D510-115868BEBE86}|StudentCQRSMediatrDemo.csproj|solutionrelative:application\\commands\\createstudent\\createstudenthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6158FCFD-7205-4A78-D510-115868BEBE86}|StudentCQRSMediatrDemo.csproj|c:\\users\\adm\\onedrive\\desktop\\chubb training\\dotnet\\studentcqrsmediatrdemo\\application\\commands\\createstudent\\createstudentcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6158FCFD-7205-4A78-D510-115868BEBE86}|StudentCQRSMediatrDemo.csproj|solutionrelative:application\\commands\\createstudent\\createstudentcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6158FCFD-7205-4A78-D510-115868BEBE86}|StudentCQRSMediatrDemo.csproj|c:\\users\\adm\\onedrive\\desktop\\chubb training\\dotnet\\studentcqrsmediatrdemo\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6158FCFD-7205-4A78-D510-115868BEBE86}|StudentCQRSMediatrDemo.csproj|solutionrelative:data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\adm\\OneDrive\\Desktop\\CHUBB Training\\dotnet\\StudentCQRSMediatrDemo\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\adm\\OneDrive\\Desktop\\CHUBB Training\\dotnet\\StudentCQRSMediatrDemo\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T11:18:15.583Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "StudentsController.cs",
+              "DocumentMoniker": "C:\\Users\\adm\\OneDrive\\Desktop\\CHUBB Training\\dotnet\\StudentCQRSMediatrDemo\\Controllers\\StudentsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\StudentsController.cs",
+              "ToolTip": "C:\\Users\\adm\\OneDrive\\Desktop\\CHUBB Training\\dotnet\\StudentCQRSMediatrDemo\\Controllers\\StudentsController.cs",
+              "RelativeToolTip": "Controllers\\StudentsController.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAQwDEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T11:17:47.293Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ExceptionHandlingMiddleware.cs",
+              "DocumentMoniker": "C:\\Users\\adm\\OneDrive\\Desktop\\CHUBB Training\\dotnet\\StudentCQRSMediatrDemo\\Middlewares\\ExceptionHandlingMiddleware.cs",
+              "RelativeDocumentMoniker": "Middlewares\\ExceptionHandlingMiddleware.cs",
+              "ToolTip": "C:\\Users\\adm\\OneDrive\\Desktop\\CHUBB Training\\dotnet\\StudentCQRSMediatrDemo\\Middlewares\\ExceptionHandlingMiddleware.cs",
+              "RelativeToolTip": "Middlewares\\ExceptionHandlingMiddleware.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAuwDIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T11:16:34.747Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ValidationBehavior.cs",
+              "DocumentMoniker": "C:\\Users\\adm\\OneDrive\\Desktop\\CHUBB Training\\dotnet\\StudentCQRSMediatrDemo\\Behaviors\\ValidationBehavior.cs",
+              "RelativeDocumentMoniker": "Behaviors\\ValidationBehavior.cs",
+              "ToolTip": "C:\\Users\\adm\\OneDrive\\Desktop\\CHUBB Training\\dotnet\\StudentCQRSMediatrDemo\\Behaviors\\ValidationBehavior.cs",
+              "RelativeToolTip": "Behaviors\\ValidationBehavior.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAuwBkAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T11:15:56.309Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CreateStudentValidator.cs",
+              "DocumentMoniker": "C:\\Users\\adm\\OneDrive\\Desktop\\CHUBB Training\\dotnet\\StudentCQRSMediatrDemo\\Application\\Commands\\CreateStudent\\CreateStudentValidator.cs",
+              "RelativeDocumentMoniker": "Application\\Commands\\CreateStudent\\CreateStudentValidator.cs",
+              "ToolTip": "C:\\Users\\adm\\OneDrive\\Desktop\\CHUBB Training\\dotnet\\StudentCQRSMediatrDemo\\Application\\Commands\\CreateStudent\\CreateStudentValidator.cs",
+              "RelativeToolTip": "Application\\Commands\\CreateStudent\\CreateStudentValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T11:14:52.053Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "GetAllStudentsHandler.cs",
+              "DocumentMoniker": "C:\\Users\\adm\\OneDrive\\Desktop\\CHUBB Training\\dotnet\\StudentCQRSMediatrDemo\\Application\\Queries\\GetAllStudents\\GetAllStudentsHandler.cs",
+              "RelativeDocumentMoniker": "Application\\Queries\\GetAllStudents\\GetAllStudentsHandler.cs",
+              "ToolTip": "C:\\Users\\adm\\OneDrive\\Desktop\\CHUBB Training\\dotnet\\StudentCQRSMediatrDemo\\Application\\Queries\\GetAllStudents\\GetAllStudentsHandler.cs",
+              "RelativeToolTip": "Application\\Queries\\GetAllStudents\\GetAllStudentsHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T11:14:07.914Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\adm\\OneDrive\\Desktop\\CHUBB Training\\dotnet\\StudentCQRSMediatrDemo\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "Models\\Student.cs",
+              "ToolTip": "C:\\Users\\adm\\OneDrive\\Desktop\\CHUBB Training\\dotnet\\StudentCQRSMediatrDemo\\Models\\Student.cs",
+              "RelativeToolTip": "Models\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T10:58:53.86Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "GetAllStudentsQuery.cs",
+              "DocumentMoniker": "C:\\Users\\adm\\OneDrive\\Desktop\\CHUBB Training\\dotnet\\StudentCQRSMediatrDemo\\Application\\Queries\\GetAllStudents\\GetAllStudentsQuery.cs",
+              "RelativeDocumentMoniker": "Application\\Queries\\GetAllStudents\\GetAllStudentsQuery.cs",
+              "ToolTip": "C:\\Users\\adm\\OneDrive\\Desktop\\CHUBB Training\\dotnet\\StudentCQRSMediatrDemo\\Application\\Queries\\GetAllStudents\\GetAllStudentsQuery.cs",
+              "RelativeToolTip": "Application\\Queries\\GetAllStudents\\GetAllStudentsQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T11:13:36.416Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DeleteStudentHandler.cs",
+              "DocumentMoniker": "C:\\Users\\adm\\OneDrive\\Desktop\\CHUBB Training\\dotnet\\StudentCQRSMediatrDemo\\Application\\Commands\\DeleteStudent\\DeleteStudentHandler.cs",
+              "RelativeDocumentMoniker": "Application\\Commands\\DeleteStudent\\DeleteStudentHandler.cs",
+              "ToolTip": "C:\\Users\\adm\\OneDrive\\Desktop\\CHUBB Training\\dotnet\\StudentCQRSMediatrDemo\\Application\\Commands\\DeleteStudent\\DeleteStudentHandler.cs",
+              "RelativeToolTip": "Application\\Commands\\DeleteStudent\\DeleteStudentHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T11:12:40.386Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DeleteStudentCommand.cs",
+              "DocumentMoniker": "C:\\Users\\adm\\OneDrive\\Desktop\\CHUBB Training\\dotnet\\StudentCQRSMediatrDemo\\Application\\Commands\\DeleteStudent\\DeleteStudentCommand.cs",
+              "RelativeDocumentMoniker": "Application\\Commands\\DeleteStudent\\DeleteStudentCommand.cs",
+              "ToolTip": "C:\\Users\\adm\\OneDrive\\Desktop\\CHUBB Training\\dotnet\\StudentCQRSMediatrDemo\\Application\\Commands\\DeleteStudent\\DeleteStudentCommand.cs",
+              "RelativeToolTip": "Application\\Commands\\DeleteStudent\\DeleteStudentCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T11:12:15.37Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "UpdateStudentHandler.cs",
+              "DocumentMoniker": "C:\\Users\\adm\\OneDrive\\Desktop\\CHUBB Training\\dotnet\\StudentCQRSMediatrDemo\\Application\\Commands\\UpdateStudent\\UpdateStudentHandler.cs",
+              "RelativeDocumentMoniker": "Application\\Commands\\UpdateStudent\\UpdateStudentHandler.cs",
+              "ToolTip": "C:\\Users\\adm\\OneDrive\\Desktop\\CHUBB Training\\dotnet\\StudentCQRSMediatrDemo\\Application\\Commands\\UpdateStudent\\UpdateStudentHandler.cs",
+              "RelativeToolTip": "Application\\Commands\\UpdateStudent\\UpdateStudentHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T11:11:21.853Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "UpdateStudentCommand.cs",
+              "DocumentMoniker": "C:\\Users\\adm\\OneDrive\\Desktop\\CHUBB Training\\dotnet\\StudentCQRSMediatrDemo\\Application\\Commands\\UpdateStudent\\UpdateStudentCommand.cs",
+              "RelativeDocumentMoniker": "Application\\Commands\\UpdateStudent\\UpdateStudentCommand.cs",
+              "ToolTip": "C:\\Users\\adm\\OneDrive\\Desktop\\CHUBB Training\\dotnet\\StudentCQRSMediatrDemo\\Application\\Commands\\UpdateStudent\\UpdateStudentCommand.cs",
+              "RelativeToolTip": "Application\\Commands\\UpdateStudent\\UpdateStudentCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T11:10:46.376Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CreateStudentHandler.cs",
+              "DocumentMoniker": "C:\\Users\\adm\\OneDrive\\Desktop\\CHUBB Training\\dotnet\\StudentCQRSMediatrDemo\\Application\\Commands\\CreateStudent\\CreateStudentHandler.cs",
+              "RelativeDocumentMoniker": "Application\\Commands\\CreateStudent\\CreateStudentHandler.cs",
+              "ToolTip": "C:\\Users\\adm\\OneDrive\\Desktop\\CHUBB Training\\dotnet\\StudentCQRSMediatrDemo\\Application\\Commands\\CreateStudent\\CreateStudentHandler.cs",
+              "RelativeToolTip": "Application\\Commands\\CreateStudent\\CreateStudentHandler.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAuwB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T11:09:19.959Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CreateStudentCommand.cs",
+              "DocumentMoniker": "C:\\Users\\adm\\OneDrive\\Desktop\\CHUBB Training\\dotnet\\StudentCQRSMediatrDemo\\Application\\Commands\\CreateStudent\\CreateStudentCommand.cs",
+              "RelativeDocumentMoniker": "Application\\Commands\\CreateStudent\\CreateStudentCommand.cs",
+              "ToolTip": "C:\\Users\\adm\\OneDrive\\Desktop\\CHUBB Training\\dotnet\\StudentCQRSMediatrDemo\\Application\\Commands\\CreateStudent\\CreateStudentCommand.cs",
+              "RelativeToolTip": "Application\\Commands\\CreateStudent\\CreateStudentCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T11:08:36.32Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\adm\\OneDrive\\Desktop\\CHUBB Training\\dotnet\\StudentCQRSMediatrDemo\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\adm\\OneDrive\\Desktop\\CHUBB Training\\dotnet\\StudentCQRSMediatrDemo\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T10:59:36.723Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
